@@ -1,2 +1,2 @@
 # hangman
-A CLI hangman game built in Python.
+A CLI hangman game.
